@@ -14,8 +14,6 @@ I'm a Software Engineer who loves turning ideas into real-world products, buildi
 
 I enjoy experimenting with new technologies, solving engineering problems, and building applications that make a difference.
 
-🔭 Currently working as **SDE-1 at Hapminds**
-
 🌱 Currently exploring **Generative AI, AI Engineering, LLMs, Agentic AI and AGI**
 
 💻 Building scalable applications with **React.js, Next.js, JavaScript and modern frontend technologies**
